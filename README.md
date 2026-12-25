@@ -2,6 +2,8 @@
 
 [![corewebvitals/state-of-cwv-mcp MCP server](https://glama.ai/mcp/servers/corewebvitals/state-of-cwv-mcp/badges/score.svg)](https://glama.ai/mcp/servers/corewebvitals/state-of-cwv-mcp)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-corewebvitals-state-of-cwv-mcp-ed02f0ff/badge.svg)](https://www.tensorblock.co/mcp/servers/github-corewebvitals-state-of-cwv-mcp-ed02f0ff)
+
 Free remote MCP for Core Web Vitals metrics by CMS, CDN, and framework (Chrome field data + multi-site crawl). Same numbers as the public [State of Web Vitals explorer](https://www.corewebvitals.io/state-of-cwv/explorer).
 
 ## Connect (preferred)
